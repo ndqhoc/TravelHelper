@@ -21,6 +21,3 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Deploy to Streamlit Community Cloud
-1. Push this repository to GitHub (excluding `.venv/` and model caches).
-2. Go to [share.streamlit.io](https://share.streamlit.io), select the repository and `app.py`, and deploy.
